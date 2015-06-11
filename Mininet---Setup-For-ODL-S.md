@@ -1,4 +1,3 @@
-# Introduction
 This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDaylight as a service (ODL-S).
 
 1. Install Mininet
