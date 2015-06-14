@@ -16,7 +16,7 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
     1.  In Mininet, output the configuration of the **GW-IFACE** using ifconfig.  In this output obtain the Mask (call this **GW-MASK**).  In the example GW-MASK is 255.255.255.0.
         1. `ifconfig`
         1. ![Mininet ifconfig Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-ifconfig.png)
-    1.  In Mininet, obtain the MAC address for **GW-IP** using arp command (call this GW-MAC).  In the example below our GW-IP is 10.0.2.2 and the result from the arp command for this is 52:54:00:12:35:02
+    1.  In Mininet, obtain the MAC address for **GW-IP** using arp command (call this **GW-MAC**).  In the example below our GW-IP is 10.0.2.2 and the result from the arp command for this is 52:54:00:12:35:02
         1. `arp -a 10.0.2.2`
         1. ![Mininet arp Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-arp.png)
 1. In Mininet, obtain the FirstSdnApp python applications
