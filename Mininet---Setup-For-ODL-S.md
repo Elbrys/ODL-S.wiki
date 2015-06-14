@@ -8,7 +8,7 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
 1. Add a second NAT adapter to Mininet VM image (so you can configure the Mininet switch to communicate with internet) - we assume this is adapter 3 (eth2 in Mininet).
     1.![Mininet adapter 3 setup](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-vm-adapter3.png)
 1. Start Mininet virtual machine
-1. Login to Mininet (default user id: mininet, default password: mininet)
+1. Login to Mininet virtual machine (default user id: mininet, default password: mininet)
 1. In Mininet, ensure all of its network interfaces have IP addresses
     1. `ifconfig -a`
     1. For each network interface that does not have an IP address, run dhclient on it
