@@ -55,4 +55,4 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
 1. On ODL-S dashboard, hit your browser's 'refresh' button.  The switch you just added (or reconnected) should be green and when you click on it, it should have a status of 'connected'.  
     1.![ODL-S With Switch Added](https://github.com/Elbrys/ODL-S/blob/master/images/odls-deviceadded.png)
 1. Your SDN Switch is connected to ODL-S, in the future when you break the connection between the switch and ODL-S (via power down of switch, or network disconnect) you will only need to start the switch and then go to ODL-S and click 'Reconnect Device'.
-1. You may now write an SDN Application to target this switch (remember the **DPID** you will need this for your SDN application).
+1. You may now write an SDN Application to target this switch (remember the **DPID** because you will need this when your write/run your SDN application).
