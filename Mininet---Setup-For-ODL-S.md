@@ -1,12 +1,13 @@
 This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDaylight as a service (ODL-S).
 
 1. Install Mininet virtual machine image for VirtualBox
-1. Add Host-only adapter to Mininet VM image (so you can SSH into the Mininet VM)
+1. Add Host-only adapter to Mininet VM image (so you can SSH into the Mininet VM) - we assume this is adapter 2 (eth1 in Mininet)
+1. Add a second NAT adapter to Mininet VM image (so you can configure the Mininet switch to communicate with internet) - we assume this is adapter 3 (eth2 in Mininet).
 1. Start Mininet virtual machine
 1. Login to Mininet (default user id: mininet, default password: mininet)
 1. In Mininet, ensure all of its network interfaces have IP addresses
     1. `ifconfig -a`
-    1. If a network interface does not have an IP address, then run dhclient on it
+    1. For each network interface that does not have an IP address, run dhclient on it
         1.  `sudo dhclient eth1`
 1. Collect information about your Mininet environment so you can ssh to it later
     1.  In Mininet, obtain the IP address for the host-only adapter (call this SSH-IP).  In virtualbox if you made it adapter 2 then it will be eth1 in Mininet.  In the example below it has an ip address of 192.168.56.102.  You can test it by opening a terminal window on your host computer (not in Virtualbox) and pinging that IP.
