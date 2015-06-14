@@ -26,7 +26,7 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
         1. ![Mininet arp Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-arp.png)
 1. In Mininet, obtain the FirstSdnApp python applications
     1. git clone https://github.com/Elbrys/FirstSdnApp.git
-1. In Mininet, run the FirstSdnAppSwitch.py to create a Mininet switch and connect it to ODL-S
+1. In Mininet, run the FirstSdnAppSwitch.py to create a Mininet switch and set ODL-S as its OpenFlow controller.
     1. cd FirstSdnApp
     1. `sudo python FirstSdnAppSwitch.py --id MYAPPID`
          1.  Where MYAPPID is your Application Id from the ODL-S dashboard (sdn-developer.elbrys.com)
