@@ -31,10 +31,6 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
 1. On ODL-S dashboard (sdn-developer.elbrys.com), you need to add the switch in the ODL-S dashboard (if you already added the mininet device then you do not need to add it again, just double check the values and then 'Reconnect Device' in ODL-S dashboard).
          1.  At 'mininet>' prompt enter the command: ports.  This will output the port numbers for Mininet switch.  One of these is the WAN port, one is the LOCAL port and the rest are the ports to which end-user devices are connected.  If you followed the steps above then the port number next to 'eth2' is the WAN port (call this **WAN-PORT**).  The LOCAL port will be next to 'lo', and may be ignored.  The remaining port numbers are for end-user devices (call these **PORTS**).  In the example the WAN-PORT is 1 and PORTS is 2.  If there had been another end-user port (say 3) then PORTS would have been 2,3.
 
-              1. `ports`
-
-              1. ![Mininet ports Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-ports.png)
-
     1. On the Devices table click Add Device
     1. Enter the values you collected above as follows:
         1.  Friendly Name - Enter a string that will mean something to you.  (e.g. MyMininetSwitch)
