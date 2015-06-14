@@ -9,6 +9,7 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
     1. `ifconfig -a`
     1. For each network interface that does not have an IP address, run dhclient on it
         1.  `sudo dhclient eth1`
+        1.  `sudo dhclient eth2`
 1. Collect information about your Mininet environment so you can register your Mininet switch with ODL-S
     1.  In Mininet, print the route table and in the output, on the line with a destination of 'default' collect the IP Address for Gateway (call this **GW-IP**) and the Interface (call this **GW-IFACE**).  In the example below the GW-IP is 10.0.2.2 and the GW-IFACE is eth0.
         1. `route`
