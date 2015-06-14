@@ -30,8 +30,16 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
     1. In this window start a Mininet topology that uses ODL-S as the remote OpenFlow controller.  ODL-S controller is listening at 54.85.212.52.  Use the unsecured channel of 6634. 
         1. `sudo mn --controller=remote,ip=54.85.212.52,port=6634 --switch=ovsk --mac`
         1. ![Mininet topology Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-topology.png)
-1. In this window show OpenFlow information using the ovs-ofctl command on the switch in your mininet topology.  In the output obtain the dpid (call this DPID) and port numbers.  In the example below we run ovs-ofctl on the mininet switch s1.  The dpid is 1 and there are 
+    1. Next, launch an xterm window for host 1
+        1. `xterm h1`
+1. Open a second terminal window on your host computer and SSH (again) into Mininet using the SSH-IP you found earlier.
+    1. `ssh -X mininet@192.168.56.102`
+    1. username: mininet, password: mininet
+    1. In this window add the second NAT port you added to the Mininet virtual machine to the Mininet switch (S1) using the ovs-vsctl command.  The command assumes that the NAT port was the 3rd adapter added in the VM and therefore is interface eth2 in Mininet.
+        1. `sudo ovs-vsctl add-port s1 eth2`
+    1. Next, in this window show OpenFlow information using the ovs-ofctl command on the switch in your mininet topology.  In the output obtain the dpid (call this DPID) and port numbers.  In the example below we run ovs-ofctl on the mininet switch s1.  The dpid is 1 and there are 
         1. `sudo ovs-ofctl show s1`
+        1. ![Mininet ovs-ofctl Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-ofctl.png)
 1. On your ODL-S dashboard (sdn-developer.elbrys.com) select 'Add Device' and enter the information you collected in the previous step for the device information:
     1.  Friendly Name - Enter a string that will mean something to you.  (e.g. MyMininetSwitch)
     1.  Local IPv4 Address - Enter the value LOCAL-IP that you collected above.
