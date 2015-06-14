@@ -34,15 +34,18 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
 1. On ODL-S dashboard (sdn-developer.elbrys.com), you need to add the switch in the ODL-S dashboard (if you already added the mininet device then you do not need to add it again, just double check the values and then 'Reconnect Device' in ODL-S dashboard).
     1. On the Devices table click Add Device
     1. Enter the values you collected above as follows:
-        1.  Friendly Name - Enter a string that will mean something to you.  (e.g. MyMininetSwitch)
-        1.  Local IPv4 Address -  **LOCAL-IP** 
-        1.  Local MAC - **LOCAL-MAC**
-        1.  Gateway IP Address - **GW-IP**
-        1.  Gateway Mask - **GW-MASK**
-        1.  Gateway MAC - **GW-MAC**
-        1.  PORTS - **PORTS**
-        1.  WAN PORT - **WAN-PORT**
-        1.  Datapath Id - **DPID**
+        | ODL-S Add Device Field        | Value To Enter           |
+        | ----------------------------- |--------------------------|
+        | Friendly Name                 | Enter a string that will mean something to you.  (e.g. MyMininetSwitch)|
+        | Local IPv4 Address            | **LOCAL-IP** |
+        | Local MAC                     | **LOCAL-MAC** |
+        | Gateway IP Address            | **GW-IP** |
+        | Gateway Mask                  | **GW-MASK** |
+        | Gateway MAC                   | **GW-MAC** |
+        | PORTS                         | **PORTS** |
+        | WAN PORT                      | **WAN-PORT** |
+        | Datapath Id                   | **DPID** |
+
     1. Click Save
 1. On ODL-S dashboard, hit your browser's 'refresh' button.  The switch you just added (or reconnected) should be green and when you click on it, it should have a status of 'connected'.  
     1.![ODL-S With Switch Added](https://github.com/Elbrys/ODL-S/blob/master/images/odls-deviceadded.png)
