@@ -26,7 +26,8 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
     1. cd FirstSdnApp
     1. `sudo python FirstSdnAppSwitch.py --id MYAPPID`
          1.  Where MYAPPID is your Application Id from the ODL-S dashboard (sdn-developer.elbrys.com)
-         1.  Notice that FirstSdnAppSwitch.py has output some information about the switch that you will need to add it to your ODL-S dashboard.  Here you will find **LOCAL-IP**, **LOCAL-MAC** and **DPID**.
+         1.  ![Mininet FirstSdnAppSwitch.py Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-firstsdnappswitch.png)
+         1.  Notice that FirstSdnAppSwitch.py has output some information about the switch that you will need to add it to your ODL-S dashboard.  Here you will find **LOCAL-IP**, **LOCAL-MAC** and **DPID**.  In the example above the LOCAL-IP is 10.0.2.15, LOCAL-MAC is 4e:59:61:94:10:ee and DPID is 4e59619410ee.
 1. On ODL-S dashboard (sdn-developer.elbrys.com), you need to add the switch in the ODL-S dashboard (if you already added the mininet device then you do not need to add it again, just double check the values and then 'Reconnect Device' in ODL-S dashboard).
     1. On the Devices table click Add Device
     1. Enter the values you collected above as follows:
