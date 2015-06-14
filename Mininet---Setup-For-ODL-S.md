@@ -23,7 +23,15 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
     1.  In Mininet, obtain the MAC address for GW-IP using arp command (call this GW-MAC).  In the example below our GW-IP is 10.0.2.2 and the result from the arp command for this is 52:54:00:12:35:02
         1. `arp -a 10.0.2.2`
         1. ![Mininet arp Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-arp.png)
-       
+1. 
+1. Open a terminal window on your host computer (not in VirtualBox) and SSH into Mininet using the SSH-IP you found earlier and the flag that allows you to start xterms (-X). 
+    1. `ssh -X mininet@192.168.56.102`
+    1. username: mininet, password: mininet
+    1. In this window start a Mininet topology that uses ODL-S as the remote OpenFlow controller.  ODL-S controller is listening at 54.85.212.52.  Use the unsecured channel of 6634. 
+        1. `sudo mn --controller=remote,ip=54.85.212.52,port=6634 --switch=ovsk --mac`
+        1. ![Mininet topology Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-topology.png)
+1. In this window show OpenFlow information using the ovs-ofctl command on the switch in your mininet topology.  In the output obtain the dpid (call this DPID) and port numbers.  In the example below we run ovs-ofctl on the mininet switch s1.  The dpid is 1 and there are 
+        1. `sudo ovs-ofctl show s1`
 1. On your ODL-S dashboard (sdn-developer.elbrys.com) select 'Add Device' and enter the information you collected in the previous step for the device information:
     1.  Friendly Name - Enter a string that will mean something to you.  (e.g. MyMininetSwitch)
     1.  Local IPv4 Address - Enter the value LOCAL-IP that you collected above.
@@ -33,10 +41,3 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
     1.  Gateway MAC - Enter the value GW-MAC that you collected above.
     1.  PORTS - Enter the value PORTS that you collected above.
     1.  WAN PORT - Enter the value WAN-PORT that you collected above.
-1. Start a Mininet topology that uses ODL-S as the remote OpenFlow controller.  ODL-S is at 54.85.212.52.  Use the unsecured channel of 6634.
-    1. `sudo mn --controller=remote,ip=54.85.212.52,port=6634 --switch=ovsk --mac`
-1. Open a terminal window on your host computer (not in VirtualBox) and SSH into Mininet using the SSH-IP you found earlier. 
-    1. `ssh mininet@192.168.56.102`
-    1. username: mininet, password: mininet
-    1. In this window show OpenFlow information using the ovs-ofctl command on the switch in your mininet topology.  In the output obtain the dpid (call this DPID) and port numbers.  In the example below we run ovs-ofctl on the mininet switch s1.  The dpid is 1 and there are 
-        1. `sudo ovs-ofctl show s1`
