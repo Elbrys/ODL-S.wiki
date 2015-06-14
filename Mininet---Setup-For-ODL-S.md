@@ -25,6 +25,8 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
     1.  Gateway IP Address - Enter the value GW-IP collected above.
     1.  Gateway Mask - Enter the value GW-MASK collected above.
     1.  Gateway MAC - Enter the value GW-MAC collected above.
+    1.  PORTS - Enter the value PORTS collected above.
+    1.  WAN PORT - Enter the value WAN-PORT collected above.
 1. Start a Mininet topology that uses ODL-S as the remote OpenFlow controller.  ODL-S is at 54.85.212.52.  Use the unsecured channel of 6634.
     1. `sudo mn --controller=remote,ip=54.85.212.52,port=6634 --switch=ovsk --mac`
 1. 
