@@ -33,7 +33,7 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
               1. ![Mininet FirstSdnAppSwitch.py Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-ports.png)
 1. On ODL-S dashboard (sdn-developer.elbrys.com), you need to add the switch in the ODL-S dashboard (if you already added the mininet device then you do not need to add it again, just double check the values and then 'Reconnect Device' in ODL-S dashboard).
     1. On the Devices table click Add Device
-    1. Enter the values you collected above as follows:
+    1. Enter the values you collected above as defined in following table, when complete click save.
 
 | ODL-S Add Device Field        | Value To Enter           |
 | ----------------------------- |--------------------------|
