@@ -3,7 +3,6 @@ This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDayli
 1. Install Mininet virtual machine image for VirtualBox
     1. [Download Mininet Virtual Machine for Virtualbox](https://github.com/mininet/mininet/wiki/Mininet-VM-Images)
 1. Add Host-only adapter to Mininet VM image (so you can SSH into the Mininet VM) - we assume this is adapter 2 (eth1 in Mininet).
-
     1.![Mininet adapter 2 setup](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-vm-adapter2.png)
 1. Add a second NAT adapter to Mininet VM image (so you can configure the Mininet switch to communicate with internet) - we assume this is adapter 3 (eth2 in Mininet).
     1.![Mininet adapter 3 setup](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-vm-adapter3.png)
