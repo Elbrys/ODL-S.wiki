@@ -3,7 +3,7 @@
 
 
 ### Step 1: Configure Your Switch To Use ODL-S
-* [Mininet](https://github.com/Elbrys/ODL-S/wiki/Mininet---Setup-For-ODL-S)
+* [Mininet](https://github.com/Elbrys/ODL-S/wiki/Configure-Mininet-To-Use-ODL-S)
 * HP
 * Tallac
 * Brocade
