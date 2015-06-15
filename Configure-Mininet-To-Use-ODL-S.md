@@ -1,4 +1,4 @@
-This page discusses how to connect a Mininet virtual switch to Elbrys' OpenDaylight as a service (ODL-S).
+This page discusses how to configure a Mininet virtual switch to use Elbrys' ODL-S as its OpenFlow controller.
 
 1. Install Mininet virtual machine image for VirtualBox
     1. [Download Mininet Virtual Machine for Virtualbox](https://github.com/mininet/mininet/wiki/Mininet-VM-Images)
