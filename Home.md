@@ -2,7 +2,7 @@
 * [ODL-S API Reference (it will take 10 seconds to render)](http://sdn-app4-staging.elbrys.com:8080/api/ape/index.html)
 
 
-### Step 1: Configure ODL-S As The OpenFlow Controller For Your Switch
+### Step 1: Configure Your Switch To Use ODL-S
 * [Mininet](https://github.com/Elbrys/ODL-S/wiki/Mininet---Setup-For-ODL-S)
 * HP
 * Tallac
