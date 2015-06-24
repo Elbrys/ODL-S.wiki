@@ -33,6 +33,7 @@ This page discusses how to configure a [Tallac WiFi Access point](https://www.ta
     "bandwidth_cap_down": 0
   },
 ```
-            1.  In the VNET copy the number (and the number only) from the vnet_id entry and use this as the value for 'switch id' on the example SDN application.
+
+            1.  In the VNET copy the number (and the number only) from the vnet_id entry and use this as the value for 'switch id' on the example SDN application.  In the example above this would be:  1033394176966106949932
     1. Follow the tutorial on dev.elbrys.com 
     1. When your application is active the Tallac AP will appear on your 'Switches' table in your ODL-S dashboard (sdn-developer.elbrys.com).  When your application is not active the Tallac AP will no longer appear.
