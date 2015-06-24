@@ -9,6 +9,6 @@ This page discusses how to configure a [Tallac WiFi Access point](https://www.ta
     1. Select 'Save'.
 1. Your Tallac AP is now connected to ODL-S.  You may now write an SDN Application to target this AP.  
     1. Check out our sample application here:  https://github.com/Elbrys/FirstSdnApp
-    1. For a Tallac AP the switch id is the AP's MAC address with no colons.
+    1. For a Tallac AP the switch id is the VNET identifier for the VNET you create via the [Tallac cloud management GUI](https://cloud.tallac.com).
     1. Follow the tutorial on dev.elbrys.com 
     1. When your application is active the Tallac AP will appear on your 'Switches' table in your ODL-S dashboard (sdn-developer.elbrys.com).  When your application is not active the Tallac AP will no longer appear.
