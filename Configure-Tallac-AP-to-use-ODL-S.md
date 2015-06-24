@@ -16,22 +16,22 @@ This page discusses how to configure a [Tallac WiFi Access point](https://www.ta
          1.  Select GET api/service_provider/network_services
          1.  You will be returned a list of the VNETs you have created in Tallac cloud management GUI.  Find the entry for the VNET to which you want to connect your SDN application.
 
-        {
-        "id": 1095,
-        "vnet_id": "/virtual-network/1033394176966106949932",
-        "venue_id": 158,
-        "venue_name": "SDN App Test Site",
-        "tenant_id": 186,
-        "tenant_org_name": "SDN App Test Customer",
-        "nas_id_format": null,
-        "ssid": "AlexTest",
-        "hidden": false,
-        "brokered": false,
-        "security": "plain-text",
-        "path_id": "1064757635676517032494",
-        "bandwidth_cap_up": 0,
-        "bandwidth_cap_down": 0
-        },
+         {
+         "id": 1095,
+         "vnet_id": "/virtual-network/1033394176966106949932",
+         "venue_id": 158,
+         "venue_name": "SDN App Test Site",
+         "tenant_id": 186,
+         "tenant_org_name": "SDN App Test Customer",
+         "nas_id_format": null,
+         "ssid": "AlexTest",
+         "hidden": false,
+         "brokered": false,
+         "security": "plain-text",
+         "path_id": "1064757635676517032494",
+         "bandwidth_cap_up": 0,
+         "bandwidth_cap_down": 0
+         },
 
 
     1.  In the VNET copy the number (and the number only) from the vnet_id entry and use this as the value for 'switch id' on the example SDN application.  In the example above this would be:  1033394176966106949932
