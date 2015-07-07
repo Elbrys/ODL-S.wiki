@@ -1,7 +1,7 @@
 This page discusses how to configure an HP ProCurve/ProVision switch to use Elbrys' ODL-S as its OpenFlow controller.
 
 1. Boot HP Switch
-1. Connect one port to the WAN (router)
+1. Connect one port to the WAN (router), call this **WAN-PORT**
 1. Connect one port to an endpoint device (a test laptop or computer)
 1. Connect to HP switch via console connection or SSH
 1. In console/ssh session:
@@ -33,7 +33,7 @@ This page discusses how to configure an HP ProCurve/ProVision switch to use Elbr
          1.  `enable`
     1. Exit from configuring openflow:
          1.  `exit`
-    1. Define the ports that will be on the OpenFlow controlled VLAN:
+    1. Define the ports that will be on the OpenFlow controlled VLAN (call these **PORTS**):
          1.  `vlan 5 untagged 5-10`
               1.  NOTE: we are defining vlan 5 because this is the vlan we defined above with `member vlan 5`, if you used something different there then you must use the same vlan here.
               1.  NOTE: we are defining ports 5 through 10 to be OpenFlow controlled, you may want a different set of ports.
@@ -48,7 +48,7 @@ This page discusses how to configure an HP ProCurve/ProVision switch to use Elbr
     1. Validate your changes:
          1.  `show openflow instance odls`
               1.  NOTE: validate the items you configured such as Configured OF Version, instance name, member list vlan, listen port, the controller id and that the connection status of the controller id is 'Connected'.
-              1.  NOTE:  Copy down the Datapath ID (you can ignore leading zeros).  You will need this later when we set up this switch in the ODL-S Dashboard.
+              1.  NOTE:  Copy down the **DPID**, Datapath ID (you can ignore leading zeros).  You will need this later when we set up this switch in the ODL-S Dashboard.
     1. Obtain the **LOCAL-IP** and **GW-IP** for the switch
          1. `show ip`
               1.  NOTE: On the DEFAULT_VLAN line, obtain the IP Address, this is the LOCAL-IP.
@@ -56,4 +56,27 @@ This page discusses how to configure an HP ProCurve/ProVision switch to use Elbr
     1. Obtain the **LOCAL-MAC** 
         1. `walkmib ifPhysAddress`
              1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the MAC address, this is the LOCAL-MAC
-    1. 
+    1. Obtain the **GW-MAC**
+         1.  `show mac-address`
+              1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the first MAC address, this is the GW-MAC
+1. On ODL-S dashboard (sdn-developer.elbrys.com), you need to add the switch in the ODL-S dashboard (if you already added the mininet device then you do not need to add it again, just double check the values and then 'Reconnect Device' in ODL-S dashboard).
+    1. On the Devices table click Add Device
+    1. Enter the values you collected above as defined in following table, when complete click save.
+
+| ODL-S Add Device Field        | Value To Enter           |
+| ----------------------------- |--------------------------|
+| Friendly Name                 | Enter a string that will mean something to you.  (e.g. MyMininetSwitch)|
+| Local IPv4 Address            | **LOCAL-IP** |
+| Local MAC                     | **LOCAL-MAC** |
+| Gateway IP Address            | **GW-IP** |
+| Gateway Mask                  | **GW-MASK** |
+| Gateway MAC                   | **GW-MAC** |
+| PORTS                         | **PORTS** |
+| WAN PORT                      | **WAN-PORT** |
+| Datapath Id                   | **DPID** |
+
+
+1. On ODL-S dashboard, hit your browser's 'refresh' button.  The switch you just added (or reconnected) should be green and when you click on it, it should have a status of 'connected'.  
+    1.![ODL-S With Switch Added](https://github.com/Elbrys/ODL-S/blob/master/images/odls-deviceadded.png)
+1. Your SDN Switch is connected to ODL-S, in the future when you break the connection between the switch and ODL-S (via power down of switch, or network disconnect) you will only need to start the switch and then go to ODL-S and click 'Reconnect Device'.
+1. You may now write an SDN Application to target this switch (remember the **DPID** because you will need this when your write/run your SDN application).
