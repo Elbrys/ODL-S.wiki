@@ -1,0 +1,49 @@
+This page discusses how to configure an HP ProCurve/ProVision switch to use Elbrys' ODL-S as its OpenFlow controller.
+
+1. Boot HP Switch
+1. Connect to HP switch via console connection or SSH
+1. In console/ssh session:
+    1. Enter the global configuration mode:
+         1. `configure`
+    1. Define the ODL-S OpenFlow controller:
+         1. `openflow controller-id 1 ip 54.85.212.52 port 6634 controller-interface vlan 1
+              1.  NOTE: the controller-id number of '1' may need to be different if you already have controller's defined.
+              1.  NOTE: we use port 6634 for insecure connection to ODL-S to avoid setting up certificates and certificate authorities.
+              1.  NOTE: we use VLAN 1 as the not-openflow-controlled vlan.  Since the communication to the OpenFlow controller cannot be on an openflow-controlled vlan this will work.  You may want to choose a different vlan (that is not openflow controlled) for your connection to ODL-S.
+    1. Define a new OpenFlow instance:
+         1. `openflow instance odls`
+    1. Define the listen port:
+         1. `listen-port 6634`
+    1. Define the VLAN that will be controlled by OpenFlow:
+         1. `member vlan 5`
+              1.  NOTE: we use vlan 5 for our openflow controlled vlan, you may use a different vlan.
+    1. Define the controller to communicate with:
+         1. `controller-id 1`
+              1.  NOTE: we use controller id 1 because that is what we defined above with the `openflow controller-id...` command.  If you used a different controller id there, then you must use that id here.
+    1. Set the OpenFlow version to use:
+         1. `version 1.0`
+              1.  NOTE: we use OpenFlow 1.0, but you could also use 1.3.
+    1. Enable the new openflow instance odls:
+         1.  `enable`
+    1. Exit from defining openflow instance odls:
+         1.  `exit`
+    1. Enable openflow:
+         1.  `enable`
+    1. Exit from configuring openflow:
+         1.  `exit`
+    1. Define the ports that will be on the OpenFlow controlled VLAN:
+         1.  `vlan 5 untagged 5-10`
+              1.  NOTE: we are defining vlan 5 because this is the vlan we defined above with `member vlan 5`, if you used something different there then you must use the same vlan here.
+              1.  NOTE: we are defining ports 5 through 10 to be OpenFlow controlled, you may want a different set of ports.
+    1.Define the IP addresses for the vlan:
+         1.  `vlan 5 ip address 10.2.1.1/24`
+    1. Define a name for the vlan:
+         1.  `vlan 5 name openflow-ports`
+              1. NOTE: we use the name openflow-ports, but you can use whatever you would like.
+    1. Commit your changes:
+         1.  `write mem`
+    1. Validate your changes:
+         1.  `show openflow instance odls`
+              1.  NOTE: validate the items you configured such as Configured OF Version, instance name, member list vlan, listen port, the controller id and that the connection status of the controller id is 'Connected'.
+              1.  NOTE:  Copy down the Datapath ID (you can ignore leading zeros).  You will need this later when we set up this switch in the ODL-S Dashboard.
+    1. 
