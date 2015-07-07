@@ -1,8 +1,9 @@
 This page discusses how to configure an HP ProCurve/ProVision switch to use Elbrys' ODL-S as its OpenFlow controller.
 
 1. Boot HP Switch
-1. Connect one port to the WAN (router), call this **WAN-PORT**
-1. Connect one port to an endpoint device (a test laptop or computer)
+1. Connect one port to the WAN (router) that will be the 'control channel' to the ODL-S OpenFlow controller.
+1. Connect another port to the WAN (router) that will be the 'data channel' for data from endpoints to the internet.  Call this **WAN-PORT**.
+1. Connect one port to an endpoint device (a test laptop or computer).
 1. Connect to HP switch via console connection or SSH
 1. In console/ssh session:
     1. Enter the global configuration mode:
@@ -38,6 +39,8 @@ This page discusses how to configure an HP ProCurve/ProVision switch to use Elbr
               1.  NOTE: we are defining vlan 5 because this is the vlan we defined above with `member vlan 5`, if you used something different there then you must use the same vlan here.
               1.  NOTE: we are defining ports 5 through 10 to be OpenFlow controlled, you may want a different set of ports.
               1.  NOTE: the test endpoint connected in an earlier step should be connected to one of these ports, if it is not, move the connection.
+              1.  NOTE: the WAN-PORT connected in an earlier step should be connected to one of these ports, if it is not, move the connection.
+              1.  NOTE: the control channel, connected in an earlier step, should *not* be connected to one of these ports, if it is, move the connection.
     1.Define the IP addresses for the vlan:
          1.  `vlan 5 ip address 10.2.1.1/24`
     1. Define a name for the vlan:
