@@ -59,13 +59,13 @@ This page discusses how to configure an HP ProCurve/ProVision switch to use Elbr
     1. Obtain the **GW-MAC**
          1.  `show mac-address`
               1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the first MAC address, this is the GW-MAC
-1. On ODL-S dashboard (sdn-developer.elbrys.com), you need to add the switch in the ODL-S dashboard (if you already added the mininet device then you do not need to add it again, just double check the values and then 'Reconnect Device' in ODL-S dashboard).
+1. On ODL-S dashboard (sdn-developer.elbrys.com), you need to add the switch in the ODL-S dashboard (if you already added the HP device then you do not need to add it again, just double check the values and then 'Reconnect Device' in ODL-S dashboard).
     1. On the Devices table click Add Device
     1. Enter the values you collected above as defined in following table, when complete click save.
 
 | ODL-S Add Device Field        | Value To Enter           |
 | ----------------------------- |--------------------------|
-| Friendly Name                 | Enter a string that will mean something to you.  (e.g. MyMininetSwitch)|
+| Friendly Name                 | Enter a string that will mean something to you.  (e.g. MyHPSwitch)|
 | Local IPv4 Address            | **LOCAL-IP** |
 | Local MAC                     | **LOCAL-MAC** |
 | Gateway IP Address            | **GW-IP** |
