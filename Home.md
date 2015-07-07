@@ -14,5 +14,6 @@
 ### Step 2: Run Example Application On Your Switch
 * [FirstSdnApp](https://github.com/Elbrys/FirstSdnApp)
 
-### Next Steps: Try Other Example Applications On Your Switch
-* [ODL-S Example Applications](https://github.com/Elbrys/ODL-S-Sample-Apps)
+### Next Steps: 
+* Try other example applications on your switch: [ODL-S Example Applications](https://github.com/Elbrys/ODL-S-Sample-Apps)
+* Get inspired by other applications built on ODL-S:  [Apps Built With ODL-S](http://dev.elbrys.com/?page_id=169)
