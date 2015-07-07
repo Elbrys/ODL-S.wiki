@@ -1,6 +1,8 @@
 This page discusses how to configure an HP ProCurve/ProVision switch to use Elbrys' ODL-S as its OpenFlow controller.
 
 1. Boot HP Switch
+1. Connect one port to the WAN (router)
+1. Connect one port to an endpoint device (a test laptop or computer)
 1. Connect to HP switch via console connection or SSH
 1. In console/ssh session:
     1. Enter the global configuration mode:
@@ -35,6 +37,7 @@ This page discusses how to configure an HP ProCurve/ProVision switch to use Elbr
          1.  `vlan 5 untagged 5-10`
               1.  NOTE: we are defining vlan 5 because this is the vlan we defined above with `member vlan 5`, if you used something different there then you must use the same vlan here.
               1.  NOTE: we are defining ports 5 through 10 to be OpenFlow controlled, you may want a different set of ports.
+              1.  NOTE: the test endpoint connected in an earlier step should be connected to one of these ports, if it is not, move the connection.
     1.Define the IP addresses for the vlan:
          1.  `vlan 5 ip address 10.2.1.1/24`
     1. Define a name for the vlan:
@@ -46,4 +49,11 @@ This page discusses how to configure an HP ProCurve/ProVision switch to use Elbr
          1.  `show openflow instance odls`
               1.  NOTE: validate the items you configured such as Configured OF Version, instance name, member list vlan, listen port, the controller id and that the connection status of the controller id is 'Connected'.
               1.  NOTE:  Copy down the Datapath ID (you can ignore leading zeros).  You will need this later when we set up this switch in the ODL-S Dashboard.
+    1. Obtain the **LOCAL-IP** and **GW-IP** for the switch
+         1. `show ip`
+              1.  NOTE: On the DEFAULT_VLAN line, obtain the IP Address, this is the LOCAL-IP.
+              1.  NOTE: At the top of the information, obtain the IP address for the Default Gateway, this is the GW-IP
+    1. Obtain the **LOCAL-MAC** 
+        1. `walkmib ifPhysAddress`
+             1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the MAC address, this is the LOCAL-MAC
     1. 
