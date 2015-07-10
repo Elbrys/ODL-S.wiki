@@ -40,3 +40,12 @@ This page discusses how to configure a [Tallac WiFi Access point](https://www.ta
         1.  In the VNET copy the number (and the number only) from the vnet_id entry and use this as the value for 'switch id' on the example SDN application.  In the example above this would be:  1033394176966106949932
     1. Follow the tutorial on dev.elbrys.com 
     1. When your application is active the Tallac AP will appear on your 'Switches' table in your ODL-S dashboard (sdn-developer.elbrys.com).  When your application is not active the Tallac AP will no longer appear.
+1. Test your AP with ODL-S by trying out each application in the ODL-S Sample Applications Github repository.  Do this sequentially as they increase in complexity the OpenFlow features they exercise on your switch.
+    1. You will need 'git' installed on your software development machine (your laptop/pc)
+    1. Clone the ODL-S Sample Applications Github repository
+        1. `git clone https://github.com/Elbrys/ODL-S-Sample-Apps.git`
+    1. Change directories into ODL-S-Sample-Apps
+    1. Execute each application in turn
+        1. `python app1.py --id <your ODL-S app id> --secret <your ODL-S app secret> --switch <your switch's dpid or vnet id>`
+            1. You can obtain your ODL-S app id, secret and switch id from your ODL-S dashboard:  http://sdn-developer.elbrys.com/ 
+1. Once you have run the test applications you can now write an SDN Application to target this AP (remember the **DPID** (vnet id) because you will need this when your write/run your SDN application).
