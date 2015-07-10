@@ -1,8 +1,8 @@
 This page discusses the general process to configure other vendor's openflow-enabled switches to ODL-S.  This is a general process definition and is intended as guidance.  It is not guaranteed to work with all vendor's switches.  If you have a specific switch vendor you would like supported please send a request to support@elbrys.com
 
 1. Boot Switch
-1. Connect an endpoint to an OpenFlow controlled port on your switch
-1. Ensure the endpoint can reach the internet
+1. Connect an endpoint to a port on your switch
+1. Verify that the endpoint can reach the internet
 1. Configure ODL-S as the switch's OpenFlow controller
     1. Provide a network connection from the switch to the internet
     1. Ensure the switch can communicate on port 6634 to the internet
@@ -12,22 +12,16 @@ This page discusses the general process to configure other vendor's openflow-ena
         1. OpenFlow version: 1.0
 1. Ensure the port on which the endpoint is connected is OpenFlow controlled (check switch vendor's docs)
 1. Collect information needed for ODL-S to control traffic on your switch
-    1. Validate your changes:
-         1.  `show openflow instance odls`
-              1.  NOTE: validate the items you configured such as Configured OF Version, instance name, member list vlan, listen port, the controller id and that the connection status of the controller id is 'Connected'.
-              1.  NOTE:  Copy down the **DPID**, Datapath ID (you can ignore leading zeros).  You will need this later when we set up this switch in the ODL-S Dashboard.
-    1. Obtain the **LOCAL-IP** and **GW-IP** for the switch
-         1. `show ip`
-              1.  NOTE: On the DEFAULT_VLAN line, obtain the IP Address, this is the LOCAL-IP.
-              1.  NOTE: At the top of the information, obtain the IP address for the Default Gateway, this is the GW-IP
-    1. Obtain the **LOCAL-MAC** 
-        1. `walkmib ifPhysAddress`
-             1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the MAC address, this is the LOCAL-MAC
-    1. Obtain the **GW-MAC**
-         1.  `show mac-address`
-              1.  NOTE:  For the interface (port) number to which the switch is connected to WAN (router) collect the first MAC address, this is the GW-MAC
+    1. **DPID** - This is the datapath id that the switch reports to the OpenFlow controller.  Check your switch vendor's documentation on how to obtain this.  
+    1. **LOCAL-IP** - This is the IP address your switch is using on its wan port to the internet.
+    1. **LOCAL-MAC** - This is the MAC address your switch is using on its wan port to the internet.
+    1. **GW-IP** - This is the IP address of the gateway that your switch communicates through on the WAN port to get to the internet.
+    1. **GW-MAC** - This is the MAC address of the gateway that your switch communicates through on the WAN port to get to the internet.
+    1. **GW-MASK** - This is the IP mask defining the subnet on the LAN on which your switch communicates to the gateway.
+    1. **PORTS** - This is a list of port numbers (as defined within your switch and used by openflow rules) of the ports to which endpoints connect.  This defines all the ports that will be controlled by ODL-S.  All others will be left 'unmanaged' meaning ODL-S will let traffic pass through them.
+    1. **WAN-PORT** - This is one port number (as defined within your switch and used by openflow rules) of the port out which your switch is able to communicate with the gateway.
 1. On ODL-S dashboard (sdn-developer.elbrys.com), you need to add the switch in the ODL-S dashboard (if you already added the HP device then you do not need to add it again, just double check the values and then 'Reconnect Device' in ODL-S dashboard).
-    1. On the Devices table click Add Device
+    1. On the Devices table click Add Device (or Edit if you are just double checking the values of existing switch)
     1. Enter the values you collected above as defined in following table, when complete click save.
 
 | ODL-S Add Device Field        | Value To Enter           |
