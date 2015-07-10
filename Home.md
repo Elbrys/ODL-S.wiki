@@ -10,6 +10,7 @@
 * Brocade
 * PicaOS from Pica8
 * Cisco
+* General Process For Other Switches
 
 ### Step 2: Run Example Application On Your Switch
 * [FirstSdnApp](https://github.com/Elbrys/FirstSdnApp)
