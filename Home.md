@@ -10,7 +10,7 @@
 * Brocade
 * PicaOS from Pica8
 * Cisco
-* General Process For Other Switches
+* [General Process For Other Switches](https://github.com/Elbrys/ODL-S/wiki/Configure-Other-Switch-To-ODL-S)
 
 ### Step 2: Run Example Application On Your Switch
 * [FirstSdnApp](https://github.com/Elbrys/FirstSdnApp)
