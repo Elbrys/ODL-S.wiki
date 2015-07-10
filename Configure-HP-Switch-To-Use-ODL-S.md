@@ -41,7 +41,7 @@ This page discusses how to configure an HP ProCurve/ProVision switch to use Elbr
               1.  NOTE: the test endpoint connected in an earlier step should be connected to one of these ports, if it is not, move the connection.
               1.  NOTE: the WAN-PORT connected in an earlier step should be connected to one of these ports, if it is not, move the connection.
               1.  NOTE: the control channel, connected in an earlier step, should *not* be connected to one of these ports, if it is, move the connection.
-    1.Define the IP addresses for the vlan:
+    1. Define the IP addresses for the vlan:
          1.  `vlan 5 ip address 10.2.1.1/24`
     1. Define a name for the vlan:
          1.  `vlan 5 name openflow-ports`
