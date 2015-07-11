@@ -4,7 +4,7 @@
 
 ### Step 1: Configure Your Switch To Use ODL-S
 
-| col1 | col2 |
+
 |-------|------|
 | <a href="url"><img src="https://github.com/Elbrys/ODL-S/blob/master/images/tallac.png" align="left" height="48" width="48" ></a> | [Tallac Wi-Fi Access Point](https://github.com/Elbrys/ODL-S/wiki/Configure-Tallac-AP-to-use-ODL-S) |
 
