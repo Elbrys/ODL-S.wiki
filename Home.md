@@ -8,8 +8,9 @@
 |-------|------|
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/tallac.png" align="left" height="48" width="48" ></a> | [Tallac Wi-Fi Access Point](https://github.com/Elbrys/ODL-S/wiki/Configure-Tallac-AP-to-use-ODL-S) |
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/hp.png" align="left" height="48" width="48" ></a> | [HP ProCurve/ProVision Switch](https://github.com/Elbrys/ODL-S/wiki/Configure-HP-Switch-To-Use-ODL-S) |
+| <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/Mininet.png" align="left" height="48" width="48" ></a> | [Mininet virtual switch](https://github.com/Elbrys/ODL-S/wiki/Configure-Mininet-To-Use-ODL-S) |
 
-* [Mininet virtual switch](https://github.com/Elbrys/ODL-S/wiki/Configure-Mininet-To-Use-ODL-S)
+
 * Brocade
 * PicaOS from Pica8
 * Cisco
