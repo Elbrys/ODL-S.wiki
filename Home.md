@@ -2,8 +2,7 @@
 * [ODL-S API Reference (it will take 10 seconds to render)](http://sdn-app4-staging.elbrys.com:8080/api/ape/index.html)
 
 
-### Step 1: Configure Your Switch To Use ODL-S
-
+### Get Your Switch Working With ODL-S
 |   |   |
 |-------|------|
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/tallac.png" align="left" height="48" width="48" ></a> | [Tallac Wi-Fi Access Point](https://github.com/Elbrys/ODL-S/wiki/ODL-S-For-Tallac) |
@@ -14,9 +13,9 @@
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/cisco.jpeg" align="left" height="48" width="48" ></a> | Cisco |
 | OTHER | [General Process For Other OpenFlow-enabled Switches](https://github.com/Elbrys/ODL-S/wiki/ODL-S-For-Other) |
 
-### Step 2: Run Example Application On Your Switch
+### Try Sample Applications On Your Switch
 * [FirstSdnApp](https://github.com/Elbrys/FirstSdnApp)
+* [ODL-S Example Applications](https://github.com/Elbrys/ODL-S-Sample-Apps)
 
-### Next Steps: 
-* Try other example applications on your switch: [ODL-S Example Applications](https://github.com/Elbrys/ODL-S-Sample-Apps)
+### Insipiration
 * Get inspired by other applications built on ODL-S:  [Apps Built With ODL-S](http://dev.elbrys.com/?page_id=169)
