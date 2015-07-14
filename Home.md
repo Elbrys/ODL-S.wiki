@@ -17,5 +17,5 @@
 * [FirstSdnApp](https://github.com/Elbrys/FirstSdnApp)
 * [ODL-S Example Applications](https://github.com/Elbrys/ODL-S-Sample-Apps)
 
-### Insipiration
+### Get Inspired
 * Get inspired by other applications built on ODL-S:  [Apps Built With ODL-S](http://dev.elbrys.com/?page_id=169)
