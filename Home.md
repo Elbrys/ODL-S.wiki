@@ -2,7 +2,7 @@
 * [ODL-S API Reference (it will take 10 seconds to render)](http://sdn-app4-staging.elbrys.com:8080/api/ape/index.html)
 
 
-### Get Your Switch Working With ODL-S
+### Get Your Switch(s) Working With ODL-S
 |   |   |
 |-------|------|
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/tallac.png" align="left" height="48" width="48" ></a> | [Tallac Wi-Fi Access Point](https://github.com/Elbrys/ODL-S/wiki/ODL-S-For-Tallac) |
