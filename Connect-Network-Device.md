@@ -11,4 +11,4 @@ This is where you start to connect a network device to ODL-S.  The process is:
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/Mininet.png" align="left" height="48" width="48" ></a> | [Mininet virtual switch](https://github.com/Elbrys/ODL-S/wiki/Connect-Mininet) |
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/logo-brocade-wing-r1c-red-pos-rgb.png" align="left" height="48" width="48" ></a> | Brocade |
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/cisco.jpeg" align="left" height="48" width="48" ></a> | Cisco |
-| OTHER | [General Process For Other OpenFlow-enabled Switches](https://github.com/Elbrys/ODL-S/wiki/ODL-S-For-Other) |
+| OTHER | [General Process For Other OpenFlow-enabled Switches](https://github.com/Elbrys/ODL-S/wiki/Connect-'other') |
