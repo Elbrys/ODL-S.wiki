@@ -1,7 +1,7 @@
 This is where you start to connect a network device to ODL-S.  The process is:
    1.  Select your network device vendor from table below.  Don't see your vendor?  Try the general process (last bullet below), also email us your vendor so we can add it: [support@elbrys.com](mailto:support@elbrys.com)
    1.  Follow the directions you find there.
-   1.  Once you have your network device connected you can try-out/write SDN Applications that monitor or control it at the ???? page.
+   1.  Once you have your network device connected you can try-out/write SDN Applications that monitor or control it at the [ODL-S Applications](https://github.com/Elbrys/ODL-S/wiki/ODL-S-Applications) page.
 
 |   |   |
 |-------|------|
