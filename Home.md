@@ -1,9 +1,8 @@
-### OLD-S Application Programming Interface Reference
+This is the home page for the ODL-S Wiki.  This Wiki provides the most up to date information for working with ODL-S.
+
+* [Connect a network device to ODL-S](https://github.com/Elbrys/ODL-S/wiki/Connect-Network-Device-To-ODL-S)
+* [Try out a sample application on your connected network device]()
+* [Get inspired by other applications built using ODL-S](http://dev.elbrys.com/?page_id=169)
 * [ODL-S API Reference (it will take 10 seconds to render)](http://sdn-app4-staging.elbrys.com:8080/api/ape/index.html)
 
-### Try Sample Applications On Your Switch
-* [FirstSdnApp](https://github.com/Elbrys/FirstSdnApp)
-* [ODL-S Example Applications](https://github.com/Elbrys/ODL-S-Sample-Apps)
 
-### Get Inspired
-* Get inspired by other applications built on ODL-S:  [Apps Built With ODL-S](http://dev.elbrys.com/?page_id=169)
