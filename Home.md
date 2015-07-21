@@ -1,7 +1,7 @@
 This is the home page for the ODL-S Wiki.  This Wiki provides the most up to date information for working with ODL-S.
 
 * [Connect a network device to ODL-S](https://github.com/Elbrys/ODL-S/wiki/Connect-Network-Device-To-ODL-S)
-* [Try out a sample application on your connected network device]()
+* [Try out a sample application on your connected network device](https://github.com/Elbrys/ODL-S/wiki/ODL-S-Applications)
 * [Get inspired by other applications built using ODL-S](http://dev.elbrys.com/?page_id=169)
 * [ODL-S API Reference (it will take 10 seconds to render)](http://sdn-app4-staging.elbrys.com:8080/api/ape/index.html)
 
