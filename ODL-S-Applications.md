@@ -1,7 +1,7 @@
 This page provides you with sample applications to both try out as well as learn from.
 
 ### Prerequisites
-* [Connect a network device to your ODL-S](https://github.com/Elbrys/ODL-S/wiki/Connect-Network-Device-To-ODL-S)
+* [Connect a network device to your ODL-S](https://github.com/Elbrys/ODL-S/wiki/Connect-Network-Device)
 * Python 2.7
 
 ### Applications
