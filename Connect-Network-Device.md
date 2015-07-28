@@ -5,10 +5,10 @@ This is where you start to connect a network device to ODL-S.  The process is:
 
 |   |   |
 |-------|------|
-| <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/tallac.png" align="left" height="48" width="48" ></a> | [[Tallac Wi-Fi Access Point|Connect-Tallac]] |
+| <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/tallac.png" align="left" height="48" width="48" ></a> | [[Tallac Wi-Fi Access Point|Tallac]] |
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/pica8.jpeg" align="left" height="48" width="48" ></a> | PicaOS from Pica8 |
-| <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/hp.png" align="left" height="48" width="48" ></a> | [HP ProCurve/ProVision Switch](https://github.com/Elbrys/ODL-S/wiki/Connect-HP) |
-| <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/Mininet.png" align="left" height="48" width="48" ></a> | [Mininet virtual switch](https://github.com/Elbrys/ODL-S/wiki/Connect-Mininet) |
+| <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/hp.png" align="left" height="48" width="48" ></a> | [[HP ProCurve/ProVision Switch|HP]] |
+| <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/Mininet.png" align="left" height="48" width="48" ></a> | [[Mininet virtual switch|Mininet]] |
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/logo-brocade-wing-r1c-red-pos-rgb.png" align="left" height="48" width="48" ></a> | Brocade |
 | <a href=url><img src="https://github.com/Elbrys/ODL-S/blob/master/images/cisco.jpeg" align="left" height="48" width="48" ></a> | Cisco |
-| OTHER | [General Process For Other OpenFlow-enabled Switches](https://github.com/Elbrys/ODL-S/wiki/Connect-'other') |
+| OTHER | [[General Process For Other OpenFlow-enabled Switches|Other]] |
