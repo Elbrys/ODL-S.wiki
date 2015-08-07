@@ -19,8 +19,8 @@ This page discusses how to configure an HP ProCurve/ProVision switch to use Elbr
     1. Define a new OpenFlow instance:
          1. `openflow instance odls`
     1. Define the listen port:
-         1. `listen-port _**ODL-S-OpenFlow-Port**_`
-              1. _**ODL-S OpenFlow Port**_ can be found by going to your ODL-S dashboard (https://sdn-developer.elbrys.com) and finding it in the header of the controller table.  You must have started your controller for it to be present.
+         1. `listen-port` _**ODL-S-OpenFlow-Port**_
+              1. _**ODL-S-OpenFlow-Port**_ can be found by going to your ODL-S dashboard (https://sdn-developer.elbrys.com) and finding it in the header of the controller table.  You must have started your controller for it to be present.
     1. Define the VLAN that will be controlled by OpenFlow:
          1. `member vlan 5`
               1.  NOTE: we use vlan 5 for our openflow controlled vlan, you may use a different vlan.
