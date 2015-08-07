@@ -10,9 +10,9 @@ This page discusses how to configure an HP ProCurve/ProVision switch to use Elbr
     1. Enter the global configuration mode:
          1. `configure`
     1. Define the ODL-S OpenFlow controller:
-         1. `openflow controller-id 1 ip <ODL-S IP Address> port <ODL-S OpenFlow Port> controller-interface vlan 1
-              1.  <ODL-S IP Address> can be found by going to your ODL-S dashboard (https://sdn-developer.elbrys.com) and finding it in the header of the controller table.  You must have started your controller for it to be present.
-              1.  <ODL-S OpenFlow Port> can be found by going to your ODL-S dashboard (https://sdn-developer.elbrys.com) and finding it in the header of the controller table.  You must have started your controller for it to be present.
+         1. `openflow controller-id 1 ip _**ODL-S IP Address**_ port _**ODL-S OpenFlow Port**_ controller-interface vlan 1
+              1.  _**ODL-S IP Address**_ can be found by going to your ODL-S dashboard (https://sdn-developer.elbrys.com) and finding it in the header of the controller table.  You must have started your controller for it to be present.
+              1.  _**ODL-S OpenFlow Port**_ can be found by going to your ODL-S dashboard (https://sdn-developer.elbrys.com) and finding it in the header of the controller table.  You must have started your controller for it to be present.
               1.  NOTE: the controller-id number of '1' may need to be different if you already have controller's defined.
               1.  NOTE: we use port 6634 for insecure connection to ODL-S to avoid setting up certificates and certificate authorities.
               1.  NOTE: we use VLAN 1 as the not-openflow-controlled vlan.  Since the communication to the OpenFlow controller cannot be on an openflow-controlled vlan this will work.  You may want to choose a different vlan (that is not openflow controlled) for your connection to ODL-S.
