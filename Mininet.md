@@ -61,6 +61,6 @@ This page discusses how to configure a Mininet virtual switch to use Elbrys' ODL
         1. `git clone https://github.com/Elbrys/ODL-S-Sample-Apps.git`
     1. Change directories into ODL-S-Sample-Apps
     1. Execute each application in turn
-        1. `python app1.py --id <your ODL-S app id> --secret <your ODL-S app secret> --switch <your switch's dpid or vnet id>`
-            1. You can obtain your ODL-S app id, secret and switch id from your ODL-S dashboard:  http://sdn-developer.elbrys.com/ 
+        1. `python app1.py --id <your ODL-S app id> --secret <your ODL-S app secret> --switch <your switch's dpid or vnet id> --server <IP address of your ODL-S> --port <REST port of your ODL-S>`
+            1. You can obtain your ODL-S app id, secret, ip address, REST port and switch id from your ODL-S dashboard:  http://sdn-developer.elbrys.com/ 
 1. Once you have run the test applications you can now write an SDN Application to target this switch (remember the **DPID** because you will need this when your write/run your SDN application).
