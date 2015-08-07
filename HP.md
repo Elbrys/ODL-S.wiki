@@ -1,5 +1,6 @@
 This page discusses how to configure an HP ProCurve/ProVision switch to use Elbrys' ODL-S as its OpenFlow controller.
 
+1. You will need an ODL-S account. You can create one for free by signing up here: https://sdn-developer.elbrys.com
 1. Boot HP Switch
 1. Connect one port to the WAN (router) that will be the 'control channel' to the ODL-S OpenFlow controller.
 1. Connect another port to the WAN (router) that will be the 'data channel' for data from endpoints to the internet.  Call this **WAN-PORT**.
