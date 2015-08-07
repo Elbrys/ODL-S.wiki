@@ -1,6 +1,7 @@
 This page discusses how to configure a Pica8 enabled switch to use Elbrys' ODL-S as its OpenFlow controller.
 
 1. You will need an ODL-S account. You can create one for free by signing up here: https://sdn-developer.elbrys.com
+1. On your ODL-S dashboard (https://sdn-developer.elbrys.com) you will need to select and start your ODL controller.  Once started you will see IP address, OpenFlow port and REST port for your instance of ODL.
 1. SSH onto the Pica8-enabled switch (or console-in)
 1. Collect information about your Pica8-enabled switch so you can register it with ODL-S
     1.  On an endpoint connected to the Pica8-enabled switch, print the route table and in the output, on the line with a destination of 'default' collect the IP Address for Gateway (call this **GW-IP**).
