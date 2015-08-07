@@ -28,9 +28,10 @@ This page discusses how to configure a Mininet virtual switch to use Elbrys' ODL
     1. git clone https://github.com/Elbrys/FirstSdnApp.git
 1. In Mininet, run the FirstSdnAppSwitch.py to create a Mininet switch and set ODL-S as its OpenFlow controller.
     1. cd FirstSdnApp
-    1. `sudo python FirstSdnAppSwitch.py --id MYAPPID`
-         1.  Where MYAPPID is your Application Id from the ODL-S dashboard (sdn-developer.elbrys.com)
-         1.  ![Mininet FirstSdnAppSwitch.py Command Output](https://github.com/Elbrys/ODL-S/blob/master/images/mininet-firstsdnappswitch.png)
+    1. `sudo python FirstSdnAppSwitch.py --id MYAPPID --ip ODLSIP --port ODLSOPENFLOWPORT`
+         1.  Where MYAPPID is your Application Id from the ODL-S dashboard (https://sdn-developer.elbrys.com)
+         1.  Where ODLSIP is your Controller IP address from the ODL-S dashboard (https://sdn-developer.elbrys.com)
+         1.  Where ODLSOPENFLOWPORT is your Controller OpenFlow Port from the ODL-S dashboard (https://sdn-developer.elbrys.com)
          1.  Notice that FirstSdnAppSwitch.py has output some information about the switch that you will need to add it to your ODL-S dashboard.  Here you will find **LOCAL-IP**, **LOCAL-MAC** and **DPID**.  In the example above the LOCAL-IP is 10.0.2.15, LOCAL-MAC is 4e:59:61:94:10:ee and DPID is 4e59619410ee.
          1.  At `mininet>` prompt enter the command: ports.  This will output the port numbers for Mininet switch.  One of these is the WAN port, one is the LOCAL port and the rest are the ports to which end-user devices are connected.  If you followed the steps above then the port number next to 'eth2' is the WAN port (call this **WAN-PORT**).  The LOCAL port will be next to 'lo', and may be ignored.  The remaining port numbers are for end-user devices (call these **PORTS**).  In the example the WAN-PORT is 1 and PORTS is 2.  If there had been another end-user port (say 3) then PORTS would have been 2,3.
               1. `ports`
