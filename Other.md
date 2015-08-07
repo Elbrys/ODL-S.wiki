@@ -1,5 +1,7 @@
 This page discusses the general process to configure other vendor's openflow-enabled switches to ODL-S.  This is a general process definition and is intended as guidance.  It is not guaranteed to work with all vendor's switches.  If you have a specific switch vendor you would like supported please send a request to support@elbrys.com
 
+1. You will need an ODL-S account. You can create one for free by signing up here: https://sdn-developer.elbrys.com
+1. On your ODL-S dashboard (https://sdn-developer.elbrys.com) you will need to select and start your ODL controller.  Once started you will see IP address, OpenFlow port and REST port for your instance of ODL.
 1. Boot Switch
 1. Connect an endpoint to a port on your switch
 1. Verify that the endpoint can reach the internet
