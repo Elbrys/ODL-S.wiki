@@ -28,7 +28,7 @@ This page discusses how to configure a Mininet virtual switch to use Elbrys' ODL
     1. git clone https://github.com/Elbrys/FirstSdnApp.git
 1. In Mininet, run the FirstSdnAppSwitch.py to create a Mininet switch and set ODL-S as its OpenFlow controller.
     1. cd FirstSdnApp
-    1. `sudo python FirstSdnAppSwitch.py --id MYAPPID --ip ODLSIP --port ODLSOPENFLOWPORT`
+    1. `sudo python FirstSdnAppSwitch.py --id MYAPPID --server ODLSIP --port ODLSOPENFLOWPORT`
          1.  Where MYAPPID is your Application Id from the ODL-S dashboard (https://sdn-developer.elbrys.com)
          1.  Where ODLSIP is your Controller IP address from the ODL-S dashboard (https://sdn-developer.elbrys.com)
          1.  Where ODLSOPENFLOWPORT is your Controller OpenFlow Port from the ODL-S dashboard (https://sdn-developer.elbrys.com)
