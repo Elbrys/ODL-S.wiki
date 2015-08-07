@@ -5,11 +5,12 @@ This page discusses the general process to configure other vendor's openflow-ena
 1. Verify that the endpoint can reach the internet
 1. Configure ODL-S as the switch's OpenFlow controller
     1. Provide a network connection from the switch to the internet
-    1. Ensure the switch can communicate on port 6634 to the internet
+    1. Ensure the switch can communicate on port _**ODL-S-Controller-OpenFlow-Port**_ to the internet
     1. Configure the switch's OpenFlow controller settings to point to ODL-S:
-        1. IP address:  54.85.212.52
-        1. Port: 6634
+        1. IP address:  **_ODL-S-Controller-IP-Address_**
+        1. Port: _**ODL-S-Controller-OpenFlow-Port**_
         1. OpenFlow version: 1.0
+    1. NOTE: You can find your _**ODL-S-Controller-IP-Address**_ and _**ODL-S-Controller-OpenFlow-Port**_ on your ODL-S dashboard at https://sdn-developer.elbrys.com
 1. Ensure the port on which the endpoint is connected is OpenFlow controlled (check switch vendor's docs)
 1. Collect information needed for ODL-S to control traffic on your switch
     1. **DPID** - This is the datapath id that the switch reports to the OpenFlow controller.  Check your switch vendor's documentation on how to obtain this.  
@@ -20,7 +21,7 @@ This page discusses the general process to configure other vendor's openflow-ena
     1. **GW-MASK** - This is the IP mask defining the subnet on the LAN on which your switch communicates to the gateway.
     1. **PORTS** - This is a list of port numbers (as defined within your switch and used by openflow rules) of the ports to which endpoints connect.  This defines all the ports that will be controlled by ODL-S.  All others will be left 'unmanaged' meaning ODL-S will let traffic pass through them.
     1. **WAN-PORT** - This is one port number (as defined within your switch and used by openflow rules) of the port out which your switch is able to communicate with the gateway.
-1. On ODL-S dashboard (sdn-developer.elbrys.com), you need to add the switch in the ODL-S dashboard (if you already added the HP device then you do not need to add it again, just double check the values and then 'Reconnect Device' in ODL-S dashboard).
+1. On ODL-S dashboard (https://sdn-developer.elbrys.com), you need to add the switch in the ODL-S dashboard (if you already added the HP device then you do not need to add it again, just double check the values and then 'Reconnect Device' in ODL-S dashboard).
     1. On the Devices table click Add Device (or Edit if you are just double checking the values of existing switch)
     1. Enter the values you collected above as defined in following table, when complete click save.
 
@@ -46,6 +47,6 @@ This page discusses the general process to configure other vendor's openflow-ena
         1. `git clone https://github.com/Elbrys/ODL-S-Sample-Apps.git`
     1. Change directories into ODL-S-Sample-Apps
     1. Execute each application in turn
-        1. `python app1.py --id <your ODL-S app id> --secret <your ODL-S app secret> --switch <your switch's dpid or vnet id>`
-            1. You can obtain your ODL-S app id, secret and switch id from your ODL-S dashboard:  http://sdn-developer.elbrys.com/ 
+        1. `python app1.py --id <your ODL-S app id> --secret <your ODL-S app secret> --switch <your switch's dpid or vnet id> --server <IP address of your ODL-S> --port <REST port of your ODL-S>`
+            1. You can obtain your ODL-S app id, secret, ip address, REST port and switch id from your ODL-S dashboard:  http://sdn-developer.elbrys.com/ 
 1. Once you have run the test applications you can now write an SDN Application to target this switch (remember the **DPID** because you will need this when your write/run your SDN application).  
