@@ -1,6 +1,7 @@
 This page discusses how to configure a Mininet virtual switch to use Elbrys' ODL-S as its OpenFlow controller.
 
 1. You will need an ODL-S account. You can create one for free by signing up here: https://sdn-developer.elbrys.com
+1. On your ODL-S dashboard (https://sdn-developer.elbrys.com) you will need to select and start your ODL controller.  Once started you will see IP address, OpenFlow port and REST port for your instance of ODL.
 1. Install Mininet virtual machine image for VirtualBox
     1. [Download Mininet Virtual Machine for Virtualbox](https://github.com/mininet/mininet/wiki/Mininet-VM-Images)
 1. Add Host-only adapter to Mininet VM image (so you can SSH into the Mininet VM) - we assume this is adapter 2 (eth1 in Mininet).
